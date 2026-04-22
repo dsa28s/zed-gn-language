@@ -41,3 +41,7 @@ binary from the latest `google/gn-language-server` release.
 
 Zed does not expose the VS Code custom commands used by the upstream extension,
 so this extension initializes the language server with `vscode_extension: false`.
+
+## License
+
+Apache-2.0
