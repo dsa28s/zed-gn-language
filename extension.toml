@@ -1,0 +1,24 @@
+id = "gn"
+name = "GN"
+description = "GN language support with syntax highlighting and gn-language-server integration."
+version = "1.4.22.1340"
+schema_version = 1
+authors = ["Dora Lee"]
+repository = "https://github.com/dsa28s/zed-gn-language.git"
+
+[language_servers.gn-language-server]
+name = "GN Language Server"
+language = "GN"
+languages = ["GN"]
+
+[language_servers.gn-language-server.language_ids]
+"GN" = "gn"
+
+[grammars.gn]
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-gn"
+commit = "bc06955bc1e3c9ff8e9b2b2a55b38b94da923c05"
+
+[[capabilities]]
+kind = "download_file"
+host = "github.com"
+path = ["google", "gn-language-server", "releases", "download", "**"]
